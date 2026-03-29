@@ -35,7 +35,7 @@ Positronic governance is fully on-chain and decentralized. All protocol changes,
 |  - 7 Judge Validators (elected)              |
 |  - Remaining: Governance Pool                |
 |                 | propose & vote              |
-|  Layer 3: AI Treasury DAO                     |
+|  Layer 3: Treasury DAO                     |
 |  - 15% of total supply                       |
 |  - Funds development & security              |
 |  - AI-assisted proposal analysis             |
@@ -113,12 +113,12 @@ Jailed validators can request early release through governance:
 
 ## Treasury Allocation
 
-The AI Treasury DAO manages **15% of total supply** (150,000,000 ASF):
+The Treasury DAO manages **15% of total supply** (150,000,000 ASF):
 
 | Category | Allocation | Purpose |
 |----------|-----------|---------|
 | Development | 40% | Core protocol development |
-| Security | 25% | Bug bounties, audits, red teaming |
+| Security | 20% | Bug bounties, audits, red teaming |
 | Ecosystem | 20% | Developer grants, hackathons |
 | Operations | 10% | Infrastructure, node operations |
 | Reserve | 5% | Emergency fund |
